@@ -1,0 +1,1819 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessing Sneakers BR - Tênis Importados Premium</title>
+    <meta name="description" content="Tênis importados premium em Londrina. Nike, Adidas, Jordan, Yeezy. Produtos exclusivos com entrega rápida para todo Brasil.">
+    <meta name="keywords" content="tênis importados, sneakers, Nike, Adidas, Jordan, Yeezy, Londrina, calçados premium">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Blessing Sneakers BR - Tênis Importados Premium">
+    <meta property="og:description" content="Seu estilo, sua essência, sua Blessing. Tênis importados exclusivos.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👟</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-black: #0a0a0a;
+            --secondary-black: #1a1a1a;
+            --light-gray: #f5f5f5;
+            --medium-gray: #888;
+            --gold: #d4af37;
+            --dark-red: #8b0000;
+            --white: #ffffff;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--white);
+            color: var(--primary-black);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Scrollbar Custom */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--light-gray);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--secondary-black);
+            border-radius: 5px;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+            background: linear-gradient(135deg, var(--primary-black), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-black);
+            font-weight: 500;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .search-box {
+            position: relative;
+        }
+
+        .search-box input {
+            padding: 0.6rem 2.5rem 0.6rem 1rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 25px;
+            width: 200px;
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--gold);
+            width: 250px;
+        }
+
+        .search-box i {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--medium-gray);
+        }
+
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .cart-icon {
+            position: relative;
+            cursor: pointer;
+            font-size: 1.3rem;
+            transition: var(--transition);
+        }
+
+        .cart-icon:hover {
+            color: var(--gold);
+            transform: scale(1.1);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--gold);
+            color: var(--primary-black);
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: 700;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            height: 90vh;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(10, 10, 10, 0.7), rgba(212, 175, 55, 0.3));
+        }
+
+        .hero-slider {
+            display: flex;
+            animation: slide 20s infinite;
+            height: 100%;
+        }
+
+        .hero-slide {
+            min-width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .hero-slide:nth-child(1) {
+            background-image: url('https://picsum.photos/seed/sneaker1/1920/1080');
+        }
+
+        .hero-slide:nth-child(2) {
+            background-image: url('https://picsum.photos/seed/sneaker2/1920/1080');
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            z-index: 2;
+            max-width: 800px;
+            padding: 0 2rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 900;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.5rem);
+            margin-bottom: 2rem;
+            font-weight: 300;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+            animation: fadeInUp 1s ease 0.2s backwards;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 3rem;
+            background: var(--gold);
+            color: var(--primary-black);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border-radius: 30px;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            animation: fadeInUp 1s ease 0.4s backwards;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+            background: var(--dark-red);
+            color: white;
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--gold);
+        }
+
+        .section-title p {
+            color: var(--medium-gray);
+            font-size: 1.1rem;
+            margin-top: 1rem;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--gold);
+            color: var(--primary-black);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            z-index: 1;
+            box-shadow: 0 3px 10px rgba(212, 175, 55, 0.3);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.1);
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-brand {
+            color: var(--medium-gray);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--primary-black);
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-black);
+            margin-bottom: 1rem;
+        }
+
+        .product-price .old-price {
+            font-size: 1rem;
+            color: var(--medium-gray);
+            text-decoration: line-through;
+            margin-left: 0.5rem;
+            font-weight: 400;
+        }
+
+        .product-sizes {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .size-badge {
+            padding: 0.3rem 0.6rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .size-badge:hover {
+            background: var(--primary-black);
+            color: white;
+            border-color: var(--primary-black);
+        }
+
+        .add-to-cart {
+            width: 100%;
+            padding: 0.8rem;
+            background: var(--primary-black);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .add-to-cart:hover {
+            background: var(--gold);
+            color: var(--primary-black);
+            transform: translateY(-2px);
+        }
+
+        /* Filter Section */
+        .filter-section {
+            background: var(--light-gray);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 3rem;
+        }
+
+        .filter-container {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .filter-group label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--primary-black);
+        }
+
+        .filter-group select {
+            padding: 0.6rem 1rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+            transition: var(--transition);
+            min-width: 150px;
+        }
+
+        .filter-group select:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .filter-btn {
+            padding: 0.8rem 2rem;
+            background: var(--primary-black);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            align-self: flex-end;
+        }
+
+        .filter-btn:hover {
+            background: var(--gold);
+            color: var(--primary-black);
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background: var(--light-gray);
+            border-radius: 20px;
+            padding: 4rem 2rem;
+            margin: 5rem auto;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .benefit-card {
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--primary-black);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            transition: var(--transition);
+        }
+
+        .benefit-card:hover .benefit-icon {
+            transform: scale(1.1) rotate(5deg);
+            background: var(--dark-red);
+            color: white;
+        }
+
+        .benefit-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--primary-black);
+        }
+
+        .benefit-description {
+            color: var(--medium-gray);
+            line-height: 1.6;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: linear-gradient(135deg, var(--primary-black), var(--secondary-black));
+            border-radius: 20px;
+            padding: 4rem 2rem;
+            color: white;
+            margin: 5rem auto;
+        }
+
+        .testimonials .section-title h2 {
+            color: white;
+        }
+
+        .testimonials .section-title h2::after {
+            background: var(--gold);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+        }
+
+        .testimonial-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-5px);
+            border-color: var(--gold);
+        }
+
+        .stars {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--light-gray);
+            border-radius: 20px;
+            padding: 4rem 2rem;
+            margin: 5rem auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .contact-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            color: var(--primary-black);
+        }
+
+        .contact-details h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-details p {
+            color: var(--medium-gray);
+            font-size: 0.95rem;
+        }
+
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            height: 400px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(135deg, var(--primary-black), var(--secondary-black));
+            color: white;
+            padding: 4rem 2rem;
+            border-radius: 20px;
+            text-align: center;
+            margin: 5rem auto;
+        }
+
+        .newsletter h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 30px;
+            font-size: 1rem;
+            min-width: 250px;
+        }
+
+        .newsletter-form button {
+            padding: 1rem 2rem;
+            background: var(--gold);
+            color: var(--primary-black);
+            border: none;
+            border-radius: 30px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .newsletter-form button:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-black);
+            color: white;
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--gold);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+            transform: translateX(5px);
+            display: inline-block;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--gold);
+            color: var(--primary-black);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slide {
+            0%, 20% { transform: translateX(0); }
+            25%, 45% { transform: translateX(-100%); }
+            50%, 70% { transform: translateX(-200%); }
+            75%, 95% { transform: translateX(-100%); }
+            100% { transform: translateX(0); }
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: -100px;
+            right: 20px;
+            background: var(--primary-black);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: bottom 0.3s ease;
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .toast.show {
+            bottom: 20px;
+        }
+
+        .toast-icon {
+            font-size: 1.5rem;
+            color: var(--gold);
+        }
+
+        /* Loading Spinner */
+        .spinner {
+            display: none;
+            width: 40px;
+            height: 40px;
+            border: 4px solid rgba(212, 175, 55, 0.3);
+            border-top-color: var(--gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 2rem auto;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 1rem;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .search-box {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .product-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 1rem;
+            }
+
+            .filter-container {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .filter-group {
+                width: 100%;
+            }
+
+            .filter-group select {
+                width: 100%;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .newsletter-form input {
+                width: 100%;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+        }
+
+        /* Performance Optimizations */
+        img {
+            loading: lazy;
+        }
+
+        .product-card {
+            contain: layout style paint;
+        }
+
+        /* Print Styles */
+        @media print {
+            header, footer, .whatsapp-btn, .add-to-cart {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <div class="logo">Blessing Sneakers BR</div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#lancamentos">Lançamentos</a></li>
+                    <li><a href="#masculino">Masculino</a></li>
+                    <li><a href="#feminino">Feminino</a></li>
+                    <li><a href="#importados">Importados</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Buscar tênis..." id="searchInput">
+                    <i class="fas fa-search"></i>
+                </div>
+                
+                <a href="https://wa.me/5543991214033" target="_blank" class="whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    Fale Conosco
+                </a>
+                
+                <div class="cart-icon" onclick="showToast('Carrinho', 'Seu carrinho está vazio')">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+
+                <div class="mobile-menu" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide"></div>
+            <div class="hero-slide"></div>
+        </div>
+        <div class="hero-content">
+            <h1>Seu estilo, sua essência, sua Blessing.</h1>
+            <p>Tênis importados exclusivos que definem quem você é</p>
+            <a href="#lancamentos" class="cta-button">Ver Lançamentos</a>
+        </div>
+    </section>
+
+    <!-- Novidades da Semana -->
+    <section id="lancamentos">
+        <div class="section-title">
+            <h2>Novidades da Semana</h2>
+            <p>Os lançamentos mais exclusivos chegaram</p>
+        </div>
+        
+        <div class="product-grid" id="novidadesGrid">
+            <!-- Products will be loaded here -->
+        </div>
+        
+        <div class="spinner" id="novidadesSpinner"></div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section id="bestsellers">
+        <div class="section-title">
+            <h2>Best Sellers</h2>
+            <p>Os mais vendidos e amados pela nossa comunidade</p>
+        </div>
+        
+        <div class="product-grid" id="bestsellersGrid">
+            <!-- Products will be loaded here -->
+        </div>
+        
+        <div class="spinner" id="bestsellersSpinner"></div>
+    </section>
+
+    <!-- Categoria Tênis Importados -->
+    <section id="importados">
+        <div class="section-title">
+            <h2>Tênis Importados Premium</h2>
+            <p>Nike, Adidas, Jordan, New Balance, Yeezy e mais</p>
+        </div>
+        
+        <div class="filter-section">
+            <div class="filter-container">
+                <div class="filter-group">
+                    <label for="brandFilter">Marca</label>
+                    <select id="brandFilter">
+                        <option value="">Todas</option>
+                        <option value="nike">Nike</option>
+                        <option value="adidas">Adidas</option>
+                        <option value="jordan">Jordan</option>
+                        <option value="newbalance">New Balance</option>
+                        <option value="yeezy">Yeezy</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="sizeFilter">Tamanho</label>
+                    <select id="sizeFilter">
+                        <option value="">Todos</option>
+                        <option value="36">36</option>
+                        <option value="37">37</option>
+                        <option value="38">38</option>
+                        <option value="39">39</option>
+                        <option value="40">40</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                        <option value="45">45</option>
+                        <option value="46">46</option>
+                        <option value="47">47</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="colorFilter">Cor</label>
+                    <select id="colorFilter">
+                        <option value="">Todas</option>
+                        <option value="preto">Preto</option>
+                        <option value="branco">Branco</option>
+                        <option value="vermelho">Vermelho</option>
+                        <option value="azul">Azul</option>
+                        <option value="cinza">Cinza</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="priceFilter">Preço</label>
+                    <select id="priceFilter">
+                        <option value="">Todos</option>
+                        <option value="0-500">Até R$ 500</option>
+                        <option value="500-700">R$ 500 - R$ 700</option>
+                        <option value="700-1000">R$ 700 - R$ 1000</option>
+                        <option value="1000+">Acima de R$ 1000</option>
+                    </select>
+                </div>
+                
+                <button class="filter-btn" onclick="applyFilters()">Filtrar</button>
+            </div>
+        </div>
+        
+        <div class="product-grid" id="importadosGrid">
+            <!-- Products will be loaded here -->
+        </div>
+        
+        <div class="spinner" id="importadosSpinner"></div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="section-title">
+            <h2>Por que comprar na Blessing Sneakers BR?</h2>
+            <p>Exclusividade e qualidade que você merece</p>
+        </div>
+        
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <h3 class="benefit-title">Produtos Premium</h3>
+                <p class="benefit-description">Tênis importados das melhores marcas com certificado de autenticidade</p>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="benefit-title">Qualidade Verificada</h3>
+                <p class="benefit-description">Análise rigorosa de cada produto antes de chegar até você</p>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h3 class="benefit-title">Envio Rápido</h3>
+                <p class="benefit-description">Entrega expressa para todo Brasil com rastreamento em tempo real</p>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h3 class="benefit-title">Pagamento Seguro</h3>
+                <p class="benefit-description">Múltiplas formas de pagamento com total segurança e proteção</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="section-title">
+            <h2>Depoimentos Reais</h2>
+            <p>Clientes satisfeitos que confiam na Blessing</p>
+        </div>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Atendimento impecável e produto de altíssima qualidade! Meu Jordan chegou perfeito, exatamente como no anúncio. Recomendo demais!"</p>
+                <div class="testimonial-author">
+                    <img src="https://picsum.photos/seed/user1/50/50" alt="Cliente" class="author-avatar">
+                    <div class="author-info">
+                        <h4>Carlos Silva</h4>
+                        <p>São Paulo, SP</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"A melhor loja de sneakers que já comprei! Produto autêntico, entrega rápida e o atendimento é sensacional. Voltarei com certeza!"</p>
+                <div class="testimonial-author">
+                    <img src="https://picsum.photos/seed/user2/50/50" alt="Cliente" class="author-avatar">
+                    <div class="author-info">
+                        <h4>Mariana Santos</h4>
+                        <p>Rio de Janeiro, RJ</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Meu Yeezy veio antes do previsto e em perfeitas condições! A Blessing conquistou um cliente para sempre. Parabéns pela qualidade!"</p>
+                <div class="testimonial-author">
+                    <img src="https://picsum.photos/seed/user3/50/50" alt="Cliente" class="author-avatar">
+                    <div class="author-info">
+                        <h4>Lucas Oliveira</h4>
+                        <p>Curitiba, PR</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contato">
+        <div class="section-title">
+            <h2>Entre em Contato</h2>
+            <p>Estamos aqui para ajudar você a encontrar o sneaker perfeito</p>
+        </div>
+        
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>WhatsApp</h3>
+                        <p>(43) 99121-4033</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Instagram</h3>
+                        <p>@blessingsneakersbr</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Endereço</h3>
+                        <p>Rua Arcindo Sardo, 480 – Londrina, PR</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.106690092742!2d-51.1626785!3d-23.310528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94eb433f2c9c2b3f%3A0x8f8f8f8f8f8f8f8f!2sRua%20Arcindo%20Sardo%2C%20480%20-%20Londrina%2C%20PR!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <h2>Receba Ofertas Exclusivas</h2>
+        <p>Cadastre-se e ganhe 10% de desconto na primeira compra</p>
+        <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+            <input type="email" placeholder="Seu melhor e-mail" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Blessing Sneakers BR</h3>
+                <p>Tênis importados premium com a qualidade que você merece. Estilo, essência e exclusividade em cada passo.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/blessingsneakersbr" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/5543991214033" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" target="_blank">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" target="_blank">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Institucional</h3>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">Política de Troca</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Atendimento</h3>
+                <ul>
+                    <li><a href="#">Central de Ajuda</a></li>
+                    <li><a href="#">Como Comprar</a></li>
+                    <li><a href="#">Formas de Pagamento</a></li>
+                    <li><a href="#">Prazos de Entrega</a></li>
+                    <li><a href="#">Rastreamento</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> (43) 99121-4033</li>
+                    <li><i class="fas fa-envelope"></i> contato@blessingsneakersbr.com.br</li>
+                    <li><i class="fas fa-clock"></i> Seg-Sex: 9h-18h</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Londrina, PR</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Blessing Sneakers BR. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle toast-icon"></i>
+        <div>
+            <strong id="toastTitle">Sucesso!</strong>
+            <p id="toastMessage">Operação realizada com sucesso.</p>
+        </div>
+    </div>
+
+    <script>
+        // Product Data with Real Images
+        const products = {
+            novidades: [
+                {
+                    id: 21,
+                    brand: 'Nike',
+                    name: 'Blazer Low 1977 Jumbo',
+                    price: 649.90,
+                    oldPrice: null,
+                    image: 'https://z-cdn-media.chatglm.cn/files/e878f556-7b4d-4e0a-b416-2f3b41d383b9_Screenshot_20241014_185702_Samsung%20Internet.jpg?auth_key=1863498386-9eb6c6f6ccc34da98f7c3dd50ecf5336-0-9de52ba29971cb513fd46a1975295428',
+                    badge: 'Importado',
+                    sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+                    category: 'nike'
+                },
+                {
+                    id: 22,
+                    brand: 'Nike Sacai',
+                    name: 'Sacai x Nike Zoom Cortez',
+                    price: 699.90,
+                    oldPrice: 799.90,
+                    image: 'https://z-cdn-media.chatglm.cn/files/fa98897e-9145-45cc-8747-3bdb5ab910aa_Screenshot_20241014_185045_Samsung%20Internet.jpg?auth_key=1863498386-992de9a48a1f47889621ae34360ecd62-0-9c7708f2d06d87bf78d2c3bbaec4bd29',
+                    badge: 'Edição Limitada',
+                    sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+                    category: 'nike'
+                },
+                {
+                    id: 23,
+                    brand: 'Nike',
+                    name: 'Multicolor Running Pack',
+                    price: 599.90,
+                    oldPrice: null,
+                    image: 'https://z-cdn-media.chatglm.cn/files/d1878e44-c646-4e6c-b2a1-f0f94832d81e_Screenshot_20241014_185000_Samsung%20Internet.jpg?auth_key=1863498386-2f7f5ab8787947beb5d0e46a7a2c7a8d-0-76055ee474e5943cd5e43c2d2786b236',
+                    badge: 'Exclusivo',
+                    sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+                    category: 'nike'
+                },
+                {
+                    id: 24,
+                    brand: 'Jordan',
+                    name: 'Jordan 1 Retro High Green',
+                    price: 679.90,
+                    oldPrice: 799.90,
+                    image: 'https://z-cdn-media.chatglm.cn/files/f2c8599a-02c4-4070-b0f3-07d73d11dd04_Screenshot_20241006_165034_Samsung%20Internet.jpg?auth_key=1863498386-4d1ab064b7df42768961aebdb6d84493-0-965caf3779a5ed0dabc971b5a0fbb271',
+                    badge: 'Best Seller',
+                    sizes: [40, 41, 42, 43, 44, 45, 46, 47],
+                    category: 'jordan'
+                }
+            ],
+            bestsellers: [
+                {
+                    id: 25,
+                    brand: 'Nike',
+                    name: 'Dunk Low Disrupt Coconut',
+                    price: 629.90,
+                    oldPrice: null,
+                    image: 'https://z-cdn-media.chatglm.cn/files/017611a1-b1af-4ef2-a3f6-60f51bcf75bc_Screenshot_20241006_164135_Samsung%20Internet.jpg?auth_key=1863498386-d34e1900466f4e378228b3264013932a-0-54a7af5e731095e73ad052bf117f6f04',
+                    badge: 'Feminino',
+                    sizes: [36, 37, 38, 39, 40, 41, 42],
+                    category: 'nike'
+                },
+                {
+                    id: 26,
+                    brand: 'Nike',
+                    name: 'Dunk Low Disrupt Royal',
+                    price: 649.90,
+                    oldPrice: 749.90,
+                    image: 'https://z-cdn-media.chatglm.cn/files/469908ac-705f-4c7c-8ff4-b18d1cbc8b6d_Screenshot_20241006_164058_Samsung%20Internet.jpg?auth_key=1863498386-883f0bbafb91458c89294742acc4e996-0-f65ebaf33be90418504efa0d3428b4ed',
+                    badge: 'Trend',
+                    sizes: [36, 37, 38, 39, 40, 41, 42],
+                    category: 'nike'
+                },
+                {
+                    id: 27,
+                    brand: 'Nike',
+                    name: 'Air Force Low Triple Black',
+                    price: 599.90,
+                    oldPrice: null,
+                    image: 'https://z-cdn-media.chatglm.cn/files/d2d9db35-61f9-45b0-ae9f-cd359b175161_Screenshot_20241006_161732_Samsung%20Internet.jpg?auth_key=1863498386-3eca9783465f4fb7a6db9aa0874245f9-0-47b15a14d4db0cbf099b1617b127f4d5',
+                    badge: 'Clássico',
+                    sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+                    category: 'nike'
+                },
+                {
+                    id: 28,
+                    brand: 'Nike',
+                    name: 'Dunk Low Jackie Robinson',
+                    price: 669.90,
+                    oldPrice: 799.90,
+                    image: 'https://z-cdn-media.chatglm.cn/files/af686a70-5a09-4b15-9cb1-5980ede562d1_Screenshot_20241006_161456_Samsung%20Internet.jpg?auth_key=1863498386-df690b60ada24c9493d4fb596c2cd80b-0-0b80360d72411ae2fcb0784aff98db6e',
+                    badge: 'Edição Especial',
+                    sizes: [38, 39, 40, 41, 42, 43, 44],
+                    category: 'nike'
+                }
+            ],
+            importados: [
+                {
+                    id: 21,
+                    brand: 'Nike',
+                    name: 'Blazer Low 1977 Jumbo',
+                    price: 649.90,
+                    oldPrice: null,
+                    image: 'https://z-cdn-media.chatglm.cn/files/e878f556-7b4d-4e0a-b416-2f3b41d383b9_Screenshot_20241014_185702_Samsung%20Internet.jpg?auth_key=1863498386-9eb6c6f6ccc34da98f7c3dd50ecf5336-0-9de52ba29971cb513fd46a1975295428',
+                    badge: 'Importado',
+                    sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+                    category: 'nike'
+                },
+                {
+                    id: 22,
+                    brand: 'Nike Sacai',
+                    name: 'Sacai x Nike Zoom Cortez',
+                    price: 699.90,
+                    oldPrice: 799.90,
+                    image: 'https://z-cdn-media.chatglm.cn/files/fa98897e-9145-45cc-8747-3bdb5ab910aa_Screenshot_20241014_185045_Samsung%20Internet.jpg?auth_key=1863498386-992de9a48a1f47889621ae34360ecd62-0-9c7708f2d06d87bf78d2c3bbaec4bd29',
+                    badge: 'Edição Limitada',
+                    sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+                    category: 'nike'
+                },
+                {
+                    id: 23,
+                    brand: 'Nike',
+                    name: 'Multicolor Running Pack',
+                    price: 599.90,
+                    oldPrice: null,
+                    image: 'https://z-cdn-media.chatglm.cn/files/d1878e44-c646-4e6c-b2a1-f0f94832d81e_Screenshot_20241014_185000_Samsung%20Internet.jpg?auth_key=1863498386-2f7f5ab8787947beb5d0e46a7a2c7a8d-0-76055ee474e5943cd5e43c2d2786b236',
+                    badge: 'Exclusivo',
+                    sizes: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+                    category: 'nike'
+                },
+                {
+                    id: 24,
+                    brand: 'Jordan',
+                    name: 'Jordan 1 Retro High Green',
+                    price: 679.90,
+                    oldPrice: 799.90,
+                    image: 'https://z-cdn-media.chatglm.cn/files/f2c8599a-02c4-4070-b0f3-07d73d11dd04_Screenshot_20241006_165034_Samsung%20Internet.jpg?auth_key=1863498386-4d1ab064b7df42768961aebdb6d84493-0-965caf3779a5ed0dabc971b5a0fbb271',
+                    badge: 'Best Seller',
+                    sizes: [40, 41, 42, 43, 44, 45, 46, 47],
+                    category: 'jordan'
+                },
+                {
+                    id: 25,
+                    brand: 'Nike',
+                    name: 'Dunk Low Disrupt Coconut',
+                    price: 629.90,
+                    oldPrice: null,
+                    image: 'https://z-cdn-media.chatglm.cn/files/017611a1-b1af-4ef2-a3f6-60f51bcf75bc_Screenshot_20241006_164135_Samsung%20Internet.jpg?auth_key=1863498386-d34e1900466f4e378228b3264013932a-0-54a7af5e731095e73ad052bf117f6f04',
+                    badge: 'Feminino',
+                    sizes: [36, 37, 38, 39, 40, 41, 42],
+                    category: 'nike'
+                },
+                {
+                    id: 26,
+                    brand: 'Nike',
+                    name: 'Dunk Low Disrupt Royal',
+                    price: 649.90,
+                    oldPrice: 749.90,
+                    image: 'https://z-cdn-media.chatglm.cn/files/469908ac-705f-4c7c-8ff4-b18d1cbc8b6d_Screenshot_20241006_164058_Samsung%20Internet.jpg?auth_key=1863498386-883f0bbafb91458c89294742acc4e996-0-f65ebaf33be90418504efa0d3428b4ed',
+                    badge: 'Trend',
+                    sizes: [36, 37, 38, 39, 40, 41, 42],
+                    category: 'nike'
+                }
+            ]
+        };
+
+        // Cart Management
+        let cart = [];
+        let cartCount = 0;
+
+        // Load Products
+        function loadProducts() {
+            loadNovidades();
+            loadBestsellers();
+            loadImportados();
+        }
+
+        function loadNovidades() {
+            const grid = document.getElementById('novidadesGrid');
+            const spinner = document.getElementById('novidadesSpinner');
+            
+            spinner.style.display = 'block';
+            
+            setTimeout(() => {
+                grid.innerHTML = products.novidades.map(product => createProductCard(product)).join('');
+                spinner.style.display = 'none';
+            }, 500);
+        }
+
+        function loadBestsellers() {
+            const grid = document.getElementById('bestsellersGrid');
+            const spinner = document.getElementById('bestsellersSpinner');
+            
+            spinner.style.display = 'block';
+            
+            setTimeout(() => {
+                grid.innerHTML = products.bestsellers.map(product => createProductCard(product)).join('');
+                spinner.style.display = 'none';
+            }, 700);
+        }
+
+        function loadImportados() {
+            const grid = document.getElementById('importadosGrid');
+            const spinner = document.getElementById('importadosSpinner');
+            
+            spinner.style.display = 'block';
+            
+            setTimeout(() => {
+                grid.innerHTML = products.importados.map(product => createProductCard(product)).join('');
+                spinner.style.display = 'none';
+            }, 900);
+        }
+
+        function createProductCard(product) {
+            const sizesHtml = product.sizes.map(size => 
+                `<span class="size-badge" onclick="selectSize(event, ${product.id}, ${size})">${size}</span>`
+            ).join('');
+
+            return `
+                <div class="product-card" data-product-id="${product.id}">
+                    ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ''}
+                    <img src="${product.image}" alt="${product.name}" class="product-image">
+                    <div class="product-info">
+                        <div class="product-brand">${product.brand}</div>
+                        <h3 class="product-name">${product.name}</h3>
+                        <div class="product-price">
+                            R$ ${product.price.toFixed(2)}
+                            ${product.oldPrice ? `<span class="old-price">R$ ${product.oldPrice.toFixed(2)}</span>` : ''}
+                        </div>
+                        <div class="product-sizes">
+                            ${sizesHtml}
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(${product.id})">
+                            <i class="fas fa-shopping-bag"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Cart Functions
+        function addToCart(productId) {
+            const product = [...products.novidades, ...products.bestsellers, ...products.importados]
+                .find(p => p.id === productId);
+            
+            if (product) {
+                cart.push({...product, quantity: 1});
+                updateCartCount();
+                showToast('Produto Adicionado!', `${product.name} foi adicionado ao carrinho`);
+                
+                // Animate cart icon
+                const cartIcon = document.querySelector('.cart-icon');
+                cartIcon.style.transform = 'scale(1.3)';
+                setTimeout(() => {
+                    cartIcon.style.transform = 'scale(1)';
+                }, 300);
+            }
+        }
+
+        function updateCartCount() {
+            cartCount = cart.length;
+            document.getElementById('cartCount').textContent = cartCount;
+        }
+
+        // Filter Functions
+        function applyFilters() {
+            const brand = document.getElementById('brandFilter').value;
+            const size = document.getElementById('sizeFilter').value;
+            const color = document.getElementById('colorFilter').value;
+            const price = document.getElementById('priceFilter').value;
+            
+            let filtered = [...products.importados];
+            
+            if (brand) {
+                filtered = filtered.filter(p => p.category === brand);
+            }
+            
+            if (size) {
+                filtered = filtered.filter(p => p.sizes.includes(parseInt(size)));
+            }
+            
+            if (price) {
+                const [min, max] = price.split('-').map(p => p === '+' ? Infinity : parseInt(p));
+                filtered = filtered.filter(p => {
+                    if (max === undefined) return p.price >= min;
+                    return p.price >= min && p.price <= max;
+                });
+            }
+            
+            const grid = document.getElementById('importadosGrid');
+            grid.innerHTML = filtered.map(product => createProductCard(product)).join('');
+            
+            showToast('Filtros Aplicados', `${filtered.length} produtos encontrados`);
+        }
+
+        // Search Function
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            if (searchTerm.length > 2) {
+                const allProducts = [...products.novidades, ...products.bestsellers, ...products.importados];
+                const filtered = allProducts.filter(p => 
+                    p.name.toLowerCase().includes(searchTerm) ||
+                    p.brand.toLowerCase().includes(searchTerm)
+                );
+                
+                if (filtered.length > 0) {
+                    showToast('Resultados', `${filtered.length} produtos encontrados`);
+                }
+            }
+        });
+
+        // Newsletter
+        function subscribeNewsletter(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input[type="email"]').value;
+            showToast('Inscrição Realizada!', `Obrigado por se cadastrar com ${email}`);
+            e.target.reset();
+        }
+
+        // Toast Notification
+        function showToast(title, message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastTitle').textContent = title;
+            document.getElementById('toastMessage').textContent = message;
+            
+            toast.classList.add('show');
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Mobile Menu
+        function toggleMobileMenu() {
+            showToast('Menu', 'Menu mobile em desenvolvimento');
+        }
+
+        // Size Selection
+        function selectSize(event, productId, size) {
+            event.stopPropagation();
+            const badges = event.target.parentElement.querySelectorAll('.size-badge');
+            badges.forEach(badge => badge.style.background = '');
+            event.target.style.background = 'var(--primary-black)';
+            event.target.style.color = 'white';
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header Scroll Effect
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            const header = document.getElementById('header');
+            
+            if (currentScroll > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.05)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Lazy Loading Images
+        const imageObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    img.style.opacity = '0';
+                    img.onload = () => {
+                        img.style.transition = 'opacity 0.5s';
+                        img.style.opacity = '1';
+                    };
+                    observer.unobserve(img);
+                }
+            });
+        });
+
+        // Performance Monitoring
+        window.addEventListener('load', () => {
+            const loadTime = performance.timing.loadEventEnd - performance.timing.navigationStart;
+            console.log(`Page load time: ${loadTime}ms`);
+            
+            if (loadTime > 3000) {
+                console.warn('Page load time is above 3 seconds');
+            }
+        });
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            loadProducts();
+            
+            // Observe all images
+            document.querySelectorAll('img').forEach(img => {
+                imageObserver.observe(img);
+            });
+        });
+
+        // WhatsApp Integration
+        function openWhatsApp(productName = '') {
+            const message = productName 
+                ? `Olá! Tenho interesse no produto: ${productName}` 
+                : 'Olá! Gostaria de mais informações sobre os produtos.';
+            const url = `https://wa.me/5543991214033?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // Add to cart with WhatsApp option
+        function addToCartWithWhatsApp(productId) {
+            const product = [...products.novidades, ...products.bestsellers, ...products.importados]
+                .find(p => p.id === productId);
+            
+            if (product) {
+                openWhatsApp(product.name);
+            }
+        }
+    </script>
+</body>
+                  </html>
